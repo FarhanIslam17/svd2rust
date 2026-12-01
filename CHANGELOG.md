@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+- Fix duplicate type definitions when a cluster contains a register or
+  cluster with the same name (e.g. psoc6 `FM_CTL`); the cluster's register
+  block struct now gets `Cluster` appended
 - Fix register array inference regression: a derived register array with
   sequential indexes from 0 was expanded into individual registers instead of
   generating a Rust array (#938)
